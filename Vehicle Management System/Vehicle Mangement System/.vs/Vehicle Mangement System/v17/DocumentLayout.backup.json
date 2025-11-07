@@ -1,0 +1,678 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\regestrationformcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\regestrationformcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\regestrationformcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\regestrationformcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\adminregestrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\adminregestrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\adminregestrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\adminregestrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\reviewpagedrivesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\reviewpagedrivesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\reviewpagedrivesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\reviewpagedrivesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\welcomemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\welcomemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\regestrationformemployer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\regestrationformemployer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\regestrationformdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\regestrationformdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\employerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\employerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\driverpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\driverpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\employerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\employerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\inventory(bike).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\inventory(bike).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\inventory(car).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\inventory(car).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\employeepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\employeepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\employeepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\employeepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\bkashpincode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\bkashpincode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\customerpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\customerpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\bkashpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\bkashpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\paymentridesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\paymentridesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\membersdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\membersdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\membersdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\membersdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\choose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\choose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\regestrationformdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\regestrationformdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\regestrationformemployer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\regestrationformemployer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\ridesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\ridesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\paymentridesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\paymentridesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\inventory(car).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\inventory(car).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\verificationcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\verificationcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|d:\\c# lab\\c# project\\vehicle management system\\vehicle management system\\vehicle mangement system\\vehicle mangement system\\inventory(bike).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\inventory(bike).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\verificationcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\verificationcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\bikedetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\bikedetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\choose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\choose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\ridesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\ridesharing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\vehicle mangement system\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88BAE6E6-BF27-4751-9899-5F9E4078DCA7}|Vehicle Mangement System\\Vehicle Mangement System.csproj|solutionrelative:vehicle mangement system\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminRegestrationForm.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\AdminRegestrationForm.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\AdminRegestrationForm.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\AdminRegestrationForm.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\AdminRegestrationForm.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAkwF4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T06:53:45.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminRegestrationForm.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\AdminRegestrationForm.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\AdminRegestrationForm.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\AdminRegestrationForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\AdminRegestrationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-11T06:14:38.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegestrationFormCustomer.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormCustomer.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\RegestrationFormCustomer.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormCustomer.cs [Design]",
+              "RelativeToolTip": "Vehicle Mangement System\\RegestrationFormCustomer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T05:11:46.093Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegestrationFormCustomer.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormCustomer.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\RegestrationFormCustomer.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormCustomer.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\RegestrationFormCustomer.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAIwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T05:12:34.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReviewPageDriveSharing.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\ReviewPageDriveSharing.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\ReviewPageDriveSharing.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\ReviewPageDriveSharing.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\ReviewPageDriveSharing.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T13:11:45.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReviewPageDriveSharing.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\ReviewPageDriveSharing.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\ReviewPageDriveSharing.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\ReviewPageDriveSharing.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\ReviewPageDriveSharing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T06:00:40.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WelcomeMessage.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\WelcomeMessage.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\WelcomeMessage.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\WelcomeMessage.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\WelcomeMessage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T05:46:26.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegestrationFormEmployer.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormEmployer.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\RegestrationFormEmployer.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormEmployer.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormEmployer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T05:00:46.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegestrationFormDriver.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormDriver.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\RegestrationFormDriver.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormDriver.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormDriver.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T04:19:47.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\LoginPage.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\LoginPage.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\LoginPage.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\LoginPage.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAIwGQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T19:22:57.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployerDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\EmployerDashboard.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\EmployerDashboard.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\EmployerDashboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\EmployerDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T21:42:44.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\AdminDashboard.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T06:19:31.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DriverPanel.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\DriverPanel.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\DriverPanel.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\DriverPanel.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\DriverPanel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T22:03:30.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\AdminDashboard.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\AdminDashboard.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\AdminDashboard.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAkwCwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T06:35:54.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmployerDashboard.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\EmployerDashboard.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\EmployerDashboard.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\EmployerDashboard.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\EmployerDashboard.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T22:53:42.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Inventory(Bike).cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory(Bike).cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\Inventory(Bike).cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory(Bike).cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory(Bike).cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T16:21:18.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Inventory(car).cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory(car).cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\Inventory(car).cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory(car).cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory(car).cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T15:25:29.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Form1.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\Form1.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-10T19:20:06.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeePanel.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\EmployeePanel.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\EmployeePanel.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\EmployeePanel.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\EmployeePanel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T22:22:27.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployeePanel.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\EmployeePanel.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\EmployeePanel.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\EmployeePanel.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\EmployeePanel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T22:33:00.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BkashPinCode.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\BkashPinCode.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\BkashPinCode.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\BkashPinCode.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\BkashPinCode.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T17:43:39.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CustomerPanel.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\CustomerPanel.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\CustomerPanel.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\CustomerPanel.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\CustomerPanel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T22:03:08.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PaymentRideSharing.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\PaymentRideSharing.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\PaymentRideSharing.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\PaymentRideSharing.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\PaymentRideSharing.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T06:40:00.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BkashPayment.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\BkashPayment.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\BkashPayment.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\BkashPayment.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\BkashPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T12:27:45.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Form1.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\Form1.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Form1.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T19:31:26.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MembersDetails.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\MembersDetails.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\MembersDetails.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\MembersDetails.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\MembersDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T19:44:36.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MembersDetails.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\MembersDetails.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\MembersDetails.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\MembersDetails.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\MembersDetails.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T19:47:13.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginPage.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\LoginPage.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\LoginPage.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\LoginPage.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\LoginPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T19:20:20.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Choose.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Choose.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\Choose.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Choose.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\Choose.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-11T17:59:31.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RegestrationFormDriver.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormDriver.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\RegestrationFormDriver.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormDriver.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\RegestrationFormDriver.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAkwHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T04:28:59.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RegestrationFormEmployer.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormEmployer.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\RegestrationFormEmployer.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RegestrationFormEmployer.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\RegestrationFormEmployer.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAkwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T05:01:50.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RideSharing.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RideSharing.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\RideSharing.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RideSharing.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\RideSharing.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAADEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T06:18:00.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PaymentRideSharing.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\PaymentRideSharing.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\PaymentRideSharing.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\PaymentRideSharing.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\PaymentRideSharing.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T12:45:41.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Inventory(car).cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory(car).cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\Inventory(car).cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory(car).cs",
+              "RelativeToolTip": "Vehicle Mangement System\\Inventory(car).cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAjwAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-10T17:16:01.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\Inventory.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\Inventory.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-10T17:14:40.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "VerificationCode.cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\VerificationCode.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\VerificationCode.cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\VerificationCode.cs",
+              "RelativeToolTip": "Vehicle Mangement System\\VerificationCode.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T17:43:13.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Inventory(Bike).cs",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory(Bike).cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\Inventory(Bike).cs",
+              "ToolTip": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory(Bike).cs",
+              "RelativeToolTip": "Vehicle Mangement System\\Inventory(Bike).cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwBMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T16:33:35.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "VerificationCode.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\VerificationCode.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\VerificationCode.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\VerificationCode.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\VerificationCode.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T17:31:57.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "BikeDetails.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\BikeDetails.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\BikeDetails.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\BikeDetails.cs [Design]*",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\BikeDetails.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T08:57:15.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Choose.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Choose.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\Choose.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Choose.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Choose.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-11T17:47:35.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RideSharing.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RideSharing.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\RideSharing.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RideSharing.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\RideSharing.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T05:53:02.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Inventory.cs [Design]",
+              "DocumentMoniker": "D:\\C# Lab\\C# Project\\Vehicle Management System\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory.cs",
+              "RelativeDocumentMoniker": "Vehicle Mangement System\\Inventory.cs",
+              "ToolTip": "D:\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\C# Project\\Vehicle Management System\\Vehicle Mangement System\\Vehicle Mangement System\\Inventory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T15:13:20.799Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
